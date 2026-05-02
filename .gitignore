@@ -1,0 +1,11 @@
+football_env/
+venv/
+football_analysis/venv/
+__pycache__/
+*.pyc
+*.pt
+*.pkl
+*.avi
+*.mp4
+output_videos/
+stubs/
